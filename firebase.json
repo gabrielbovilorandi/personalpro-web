@@ -15,6 +15,9 @@
         "source": "/_next/static/**",
         "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
       }
+    ],
+    "rewrites": [
+      { "source": "/p/**", "function": { "functionId": "paginaPublica", "region": "southamerica-east1" } }
     ]
   }
 }
